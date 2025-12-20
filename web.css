@@ -1,14 +1,7 @@
 body{background-color: hsla(303, 85%, 34%, 1)}
-h1{background-color:#000000; color: red;}
-h1{font-size: 48px;}
-h1{text-align: center;}
-h2{background-color:hsl(110, 100%, 35%);color:rgb(255, 255, 255);}
-h2{font-weight: lighter;}
-h2{text-decoration: underline;}
-h3{background-color: yellow;}
-h3{font-style: oblique;}
-h3{line-height: 1.35;}
-h3{word-spacing: .57cm;}
+h1{background-color:#000000; color: red; font-size: 48px; text-align: center}
+h2{background-color:hsl(110, 100%, 35%);color:rgb(255, 255, 255); font-weight: lighter; text-decoration: underline}
+h3{background-color: yellow; font-style: oblique; line-height: 1.35; word-spacing: .57cm}
 p{color: rgb(148, 180, 193);} 
 p{font-variant: small-caps;}
 em{text-transform: uppercase;}
